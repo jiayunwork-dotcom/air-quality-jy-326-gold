@@ -46,7 +46,7 @@ func ParseReadings(r io.Reader) ([]Reading, error) {
 		}
 	}
 
-	var out []Reading
+	out := make([]Reading, 0)
 	line := 1
 	for {
 		rec, err := cr.Read()
